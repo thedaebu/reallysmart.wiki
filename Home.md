@@ -1,7 +1,7 @@
-Welcome to the esoteric wiki!
+Welcome to the Really Smart wiki!
 
 <p>
-  <a href="./">Esoteric</a>
+  <a href="./">Really Smart</a>
 </p>
 <ul>
   <li><a href="mvp-list">MVP list</a></li>
