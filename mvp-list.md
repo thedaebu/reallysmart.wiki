@@ -4,9 +4,11 @@
 <h3>1. Hosting on Heroku (*/*/2021)</h3>
 <h3>2. New account creation, login, and demo login(*/*/2021)</h3>
   <ul>
-    <li>Users can sign up, log in, and log out</li>
-    <li>Users can use certain features only while logged in</li>
+    <li>Users can sign up to use login-only features</li>
+    <li>Users can log in after previously signing up properly</li>
+    <li>Users can make annotations, comments, and upvotes only while logged in</li>
     <li>Users can use a demo login to use login-required features</li>
+    <li>(Bonus)Users can log out after being logged in</li>
   </ul>
 <h3>3. Tracks(*/*/2021)</h3>
   <ul>
