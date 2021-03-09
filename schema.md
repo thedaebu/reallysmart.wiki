@@ -1,4 +1,5 @@
 <h1>Postgres Database Schema</h1>
+
 <h2>users</h2>
 
 |   column name   | date type | details                            |
