@@ -13,3 +13,49 @@
 <ul>
   <li>index on <code>:username, unique: true</code></li>
 <ul>
+
+<h2>tracks</h2>
+
+| column name | date type | details                  |
+|:-----------:|-----------|--------------------------|
+|      id     | integer   | null: false, primary key |
+|    track    | string    | null: false              |
+|    title    | string    | null :false              |
+|    artist   | string    | null :false              |
+|  created_at | datetime  | null :false              |
+|  updated_at | datetime  | null :false              |
+
+<h2>annotations</h2>
+
+|  column name | date type | details                  |
+|:------------:|-----------|--------------------------|
+|      id      | integer   | null: false, primary key |
+|     body     | string    | null: false              |
+| annotator_id | integer   | null :false              |
+|   track_id   | integer   | null :false              |
+|  created_at  | datetime  | null :false              |
+|  updated_at  | datetime  | null :false              |
+
+<h2>comments</h2>
+
+|  column name  | date type | details                  |
+|:-------------:|-----------|--------------------------|
+|       id      | integer   | null: false, primary key |
+|      body     | string    | null: false              |
+|  commenter_id | integer   |                          |
+| annotation_id | integer   |                          |
+|    track_id   | integer   |                          |
+|   created_at  | datetime  | null :false              |
+|   updated_at  | datetime  | null :false              |
+
+<h2>upvotes</h2>
+
+|  column name  | date type | details                  |
+|:-------------:|-----------|--------------------------|
+|       id      | integer   | null: false, primary key |
+|   upvoter_id  | integer   | null: false, foreign key |
+|    track_id   | integer   |                          |
+| annotation_id | integer   |                          |
+|    track_id   | integer   |                          |
+|   created_at  | datetime  | null :false              |
+|   updated_at  | datetime  | null :false              |
