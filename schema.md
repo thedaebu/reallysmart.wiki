@@ -1,5 +1,4 @@
 <h1>Postgres Database Schema</h1>
-
 <h2>users</h2>
 
 |   column name   | date type | details                            |
@@ -14,6 +13,7 @@
 <ul>
   <li>index on <code>:username, unique: true</code></li>
 <ul>
+
 
 <h2>tracks</h2>
 
