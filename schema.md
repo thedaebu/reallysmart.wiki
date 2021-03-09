@@ -12,7 +12,7 @@
 
 <ul>
   <li>index on <code>:username, unique: true</code></li>
-<ul>
+</ul>
 
 
 <h2>tracks</h2>
