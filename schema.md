@@ -20,7 +20,6 @@
 | column name | date type | details                  |
 |:-----------:|-----------|--------------------------|
 |      id     | integer   | null: false, primary key |
-|    track    | string    | null: false              |
 |    title    | string    | null :false              |
 |    artist   | string    | null :false              |
 |  created_at | datetime  | null :false              |
