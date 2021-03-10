@@ -20,12 +20,12 @@
 | column name | date type | details                  |
 |:-----------:|-----------|--------------------------|
 |      id     | integer   | null: false, primary key |
-|    title    | string    | null :false              |
-|    lyrics   | text      | null :false              |
-|    artist   | text      | null :false              |
-|   artwork   | text      | null :false              |
-|  created_at | datetime  | null :false              |
-|  updated_at | datetime  | null :false              |
+|    title    | string    | null: false              |
+|    lyrics   | text      | null: false              |
+|    artist   | string    | null: false              |
+|   artwork   | string    | null: false              |
+|  created_at | datetime  | null: false              |
+|  updated_at | datetime  | null: false              |
 
 <h2>annotations</h2>
 
@@ -33,22 +33,22 @@
 |:------------:|-----------|--------------------------|
 |      id      | integer   | null: false, primary key |
 |     body     | string    | null: false              |
-| annotator_id | integer   | null :false              |
-|   track_id   | integer   | null :false              |
-|  created_at  | datetime  | null :false              |
-|  updated_at  | datetime  | null :false              |
+| annotator_id | integer   | null: false              |
+|   track_id   | integer   | null: false              |
+|  created_at  | datetime  | null: false              |
+|  updated_at  | datetime  | null: false              |
 
 <h2>comments</h2>
 
 |  column name  | date type | details                  |
 |:-------------:|-----------|--------------------------|
 |       id      | integer   | null: false, primary key |
-|      body     | string    | null: false              |
-|  commenter_id | integer   |                          |
+|      body     | text      | null: false              |
+|  commenter_id | integer   | null: false              |
 | annotation_id | integer   |                          |
 |    track_id   | integer   |                          |
-|   created_at  | datetime  | null :false              |
-|   updated_at  | datetime  | null :false              |
+|   created_at  | datetime  | null: false              |
+|   updated_at  | datetime  | null: false              |
 
 <h2>upvotes</h2>
 
@@ -58,6 +58,5 @@
 |   upvoter_id  | integer   | null: false, foreign key |
 |    track_id   | integer   |                          |
 | annotation_id | integer   |                          |
-|    track_id   | integer   |                          |
-|   created_at  | datetime  | null :false              |
-|   updated_at  | datetime  | null :false              |
+|   created_at  | datetime  | null: false              |
+|   updated_at  | datetime  | null: false              |
