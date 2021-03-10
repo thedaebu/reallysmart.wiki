@@ -5,15 +5,10 @@
       1: {
         id: 1,
         title: "El Chapo",
-        lyrics: "<p>
-                 Skrillex
-                 <br>
+        lyrics: "Skrillex           
                  Bangladesh
-                 <br>
                  I am the God (God, God, God)
-                 <br>
-                 (God, God, God, God)...
-                 </p>",
+                 (God, God, God, God)...",
         artist: "The Game",
         
       {    
