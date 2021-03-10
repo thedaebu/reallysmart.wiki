@@ -12,7 +12,10 @@
   </ul>
 <h3>3. Tracks(3/*/2021)</h3>
   <ul>
-    <li>Contains track name, artist name, artwork, producers, albums of the track at the top of the page</li>
+    <li>Contains track name, lyrics, artist name, artwork of the track at the top of the page</li>
+      <ul>
+        <li>(Bonus)Add other information such as producer, album, etc.</li>
+      </ul>
     <li>Contains a bio of the track submitted by a user on the right side of the page</li>
     <ul>
       <li>(Bonus)Contains various track information</li>
