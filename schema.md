@@ -21,7 +21,9 @@
 |:-----------:|-----------|--------------------------|
 |      id     | integer   | null: false, primary key |
 |    title    | string    | null :false              |
-|    artist   | string    | null :false              |
+|    lyrics   | text      | null :false              |
+|    artist   | text      | null :false              |
+|   artwork   | text      | null :false              |
 |  created_at | datetime  | null :false              |
 |  updated_at | datetime  | null :false              |
 
