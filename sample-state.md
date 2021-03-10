@@ -36,16 +36,27 @@
     annotations: {
       1: {
         id: 1,
-        body: "this is really smart", 
+        body: "This means that there is something going on with Selene", 
         annotator_id: 1,
         track_id: 2,
       },
     },
     comments: {
-
+      1: {
+        id: 1,
+        body: "this is really smart", 
+        commenter_id: 2,
+        annotation_id: 1,
+        track_id: "",
+      },
     },
     upvotes: {
- 
+      1: {
+        id: 1,
+        upvoter_id: 1, 
+        comment_id: 1,
+        track_id: "",
+      },
     },
   },
   ui: {
