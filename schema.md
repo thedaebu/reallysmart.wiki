@@ -23,7 +23,7 @@
 |    title    | string    | null: false              |
 |    lyrics   | text      | null: false              |
 |    artist   | string    | null: false              |
-|   artwork   | string    | null: false              |
+| artwork_url | string    | null: false              |
 |  created_at | datetime  | null: false              |
 |  updated_at | datetime  | null: false              |
 
