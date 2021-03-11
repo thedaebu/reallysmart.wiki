@@ -1,1 +1,31 @@
 <h1>Frontend Routes</h1>
+<ul>
+  <li><code>/</code></li>
+    <ul>
+      <li><code>TrackIndexItem</code></li>
+    </ul>
+</ul>
+<ul>
+  <li><code>/signup</code></li>
+    <ul>
+      <li><code>SessionForm</code></li>
+    </ul>
+</ul>
+<ul>
+  <li><code>/login</code></li>
+    <ul>
+      <li><code>SessionForm</code></li>
+    </ul>
+</ul>
+<ul>
+  <li><code>/track/:trackid</code></li>
+    <ul>
+      <li><code></code></li>
+      <li><code></code></li>
+      <li><code></code></li>
+    </ul>
+</ul>
+
+<ul>
+  <li><code></code></li>
+</ul>
