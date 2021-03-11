@@ -20,9 +20,10 @@
 <ul>
   <li><code>/track/:trackid</code></li>
     <ul>
-      <li><code></code></li>
-      <li><code></code></li>
-      <li><code></code></li>
+      <li><code>trackItem</code></li>
+      <li><code>lyricsItem</code></li>
+      <li><code>commentItem</code></li>
+      <li><code>upvoteItem</code></li>
     </ul>
 </ul>
 
