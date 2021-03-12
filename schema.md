@@ -1,6 +1,8 @@
 <h1>Postgres Database Schema</h1>
 <h2>users</h2>
 
+notes: maybe have 2 joins tables for annotation comments and track comments
+
 |   column name   | date type | details                            |
 |:---------------:|-----------|------------------------------------|
 |        id       | integer   | null: false, primary key           |
