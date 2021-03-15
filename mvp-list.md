@@ -8,7 +8,7 @@
     <li>Users can log in after previously signing up properly</li>
     <li>Users can make annotations, comments, and upvotes only while logged in</li>
     <li>Users can use a demo login to use login-required features</li>
-    <li>(Bonus)Users can log out after being logged in</li>
+    <li>Users can log out after being logged in</li>
   </ul>
 <h3>3. Tracks(3/*/2021)</h3>
   <ul>
@@ -44,7 +44,7 @@
       <li>Comments can be made of the annotation at the bottom of the right side of the page</li>
     </ul>
     <li>Comments show the name of the user who submitted the comment</li>
-    <li>(Maybe)Comments that are submitted show up without refreshing the page</li>
+    <li>Comments that are submitted show up without refreshing the page</li>
   </ul>
 <h3>6. Upvotes(3/*/2021)</h3>
   <ul>
