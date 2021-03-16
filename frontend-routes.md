@@ -1,5 +1,3 @@
-note: think about how to display upvotes
-
 <h1>Frontend Routes</h1>
 <ul>
   <li><code>/</code></li>
