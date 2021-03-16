@@ -1,8 +1,8 @@
 <h1>MVP List</h1>
 <p>Really Smart, a Genius clone, is a website that allows users to submit annotations that explain the meaning behind the lyrics of songs that can be commented on and upvoted by other users.</p>
 
-<h3>1. Hosting on Heroku (3/17/2021)</h3>
-<h3>2. New account creation, login, and demo login(3/*/2021)</h3>
+<h3>1. Hosting on Heroku (3/15/2021)</h3>
+<h3>2. New account creation, login, and demo login(3/17/2021)</h3>
   <ul>
     <li>Users can sign up to use login-only features</li>
     <li>Users can log in after previously signing up properly</li>
