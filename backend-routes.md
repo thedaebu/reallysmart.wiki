@@ -21,13 +21,13 @@
   </ul>
 <h3><code>comments</code></h3>
   <ul>
-    <li><code>GET /api/comments - comment index route</li>
+    <li><code>GET /api/comments</code> - comment index route</li>
     <li><code>POST /api/comments</code> - comment create route</li>
     <li><code>DELETE /api/comments/:id</code> - individual comment destroy route</li>
   </ul>
 <h3><code>upvotes</code></h3>
   <ul>
-    <li><code>GET /api/upvotes - upvote index route</li>
+    <li><code>GET /api/upvotes</code> - upvote index route</li>
     <li><code>POST /api/upvotes</code> - upvote create route</li>
     <li><code>DELETE /api/upvotes/:id</code> - individual upvote destroy route</li>
   <ul>
