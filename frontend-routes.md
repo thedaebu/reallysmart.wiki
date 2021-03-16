@@ -23,9 +23,6 @@ note: think about how to display upvotes
     </ul>
 </ul>
 <ul>
-  <li><code></code></li>
-</ul>
-<ul>
   <li><code>/track/:trackid</code></li>
     <ul>
       <li><code>TrackItem</code></li>
@@ -35,8 +32,4 @@ note: think about how to display upvotes
         <li><code>CommentIndexItem</code></li>
       </ul>
     </ul>
-</ul>
-
-<ul>
-  <li><code></code></li>
 </ul>
