@@ -46,16 +46,8 @@
         id: 1,
         body: "this is really smart", 
         commenter_id: 2,
-        annotation_id: 1,
-        track_id: "",
-      },
-    },
-    upvotes: {
-      1: {
-        id: 1,
-        upvoter_id: 1, 
-        comment_id: 1,
-        track_id: "",
+        commentable_id: 1,
+        commentable_type: 'annotation',
       },
     },
   },
@@ -66,7 +58,7 @@
   errors: {
     login: ["Incorrect username/password combination"],
     annotationForm: ["Annotation body cannot be blank"],
-    commentForm: {"Comment body cannot be black"],
+    commentForm: {"Comment body cannot be blank"],
   },
   session: { currentUserId: 16 }
 }
