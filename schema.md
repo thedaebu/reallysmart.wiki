@@ -44,7 +44,6 @@
   <li><code>track_id</code> references the <code>tracks</code> table</li>
   <li>index on <code>annotator_id</code></li>
   <li>index on <code>track_id</code></li>
-  <li>index on <code>track_id</code></li>
 </ul>
 
 <h2>comments</h2>
@@ -63,6 +62,7 @@
   <li><code>commenter_id</code> references the <code>users</code> table</li>
   <li><code>commentable_id</code> references the <code>tracks</code> table or the <code>comments</code> table from polymorphic associations</li>
   <li>index on <code>commenter_id</code></li>
+  <li>index on <code>commentable_id</code></li>
 </ul>
 
 <h2>upvotes</h2>
@@ -79,6 +79,5 @@
 <ul>
   <li><code>upvoter_id</code> references the <code>users</code> table</li>
   <li><code>upvotable_id</code> references the <code>tracks</code> table or the <code>comments</code> table from polymorphic associations</li>
-  <li>index on <code>upvoter_id</code></li>
   <li>index on <code>[upvoteable_id, upvoter_id], unique: true</code></li>
 </ul>
