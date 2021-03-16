@@ -1,8 +1,6 @@
 <h1>Postgres Database Schema</h1>
 <h2>users</h2>
 
-notes: maybe have 2 joins tables for annotation comments and track comments
-
 |   column name   | date type | details                            |
 |:---------------:|-----------|------------------------------------|
 |        id       | integer   | null: false, primary key           |
@@ -14,6 +12,7 @@ notes: maybe have 2 joins tables for annotation comments and track comments
 
 <ul>
   <li>index on <code>:username, unique: true</code></li>
+  <li>index on <code>:session_token, unique: true</code></li>
 </ul>
 
 
@@ -31,34 +30,55 @@ notes: maybe have 2 joins tables for annotation comments and track comments
 
 <h2>annotations</h2>
 
-|  column name | date type | details                  |
-|:------------:|-----------|--------------------------|
-|      id      | integer   | null: false, primary key |
-|     body     | string    | null: false              |
-| annotator_id | integer   | null: false              |
-|   track_id   | integer   | null: false              |
-|  created_at  | datetime  | null: false              |
-|  updated_at  | datetime  | null: false              |
+|  column name | date type | details                           |
+|:------------:|-----------|-----------------------------------|
+|      id      | integer   | null: false, primary key          |
+|     body     | text      | null: false                       |
+| annotator_id | integer   | null: false, indexed, foreign key |
+|   track_id   | integer   | null: false, indexed, foreign key |
+|  created_at  | datetime  | null: false                       |
+|  updated_at  | datetime  | null: false                       |
+
+<ul>
+  <li><code>annotator_id</code> references the <code>users</code> table</li>
+  <li><code>track_id</code> references the <code>tracks</code> table</li>
+  <li>index on <code>annotator_id</code></li>
+  <li>index on <code>track_id</code></li>
+  <li>index on <code>track_id</code></li>
+</ul>
 
 <h2>comments</h2>
 
-|  column name  | date type | details                  |
-|:-------------:|-----------|--------------------------|
-|       id      | integer   | null: false, primary key |
-|      body     | text      | null: false              |
-|  commenter_id | integer   | null: false              |
-| annotation_id | integer   |                          |
-|    track_id   | integer   |                          |
-|   created_at  | datetime  | null: false              |
-|   updated_at  | datetime  | null: false              |
+|  column name   | date type | details                           |
+|:--------------:|-----------|-----------------------------------|
+|       id       | integer   | null: false, primary key          |
+|      body      | text      | null: false                       |
+|  commenter_id  | integer   | null: false, indexed, foreign key |
+| commentable_id | integer   | null: false, indexed, foreign key |
+|commentable_type| string    | null: false,                      |
+|   created_at   | datetime  | null: false                       |
+|   updated_at   | datetime  | null: false                       |
+
+<ul>
+  <li><code>commenter_id</code> references the <code>users</code> table</li>
+  <li><code>commentable_id</code> references the <code>tracks</code> table or the <code>comments</code> table from polymorphic associations</li>
+  <li>index on <code>commenter_id</code></li>
+</ul>
 
 <h2>upvotes</h2>
 
-|  column name  | date type | details                  |
-|:-------------:|-----------|--------------------------|
-|       id      | integer   | null: false, primary key |
-|   upvoter_id  | integer   | null: false, foreign key |
-|    track_id   | integer   |                          |
-| annotation_id | integer   |                          |
-|   created_at  | datetime  | null: false              |
-|   updated_at  | datetime  | null: false              |
+|  column name  | date type | details                           |
+|:-------------:|-----------|-----------------------------------|
+|       id      | integer   | null: false, primary key          |
+|   upvoter_id  | integer   | null: false, indexed, foreign key |
+| upvoteable_id | integer   | null: false, indexed, foreign key |
+|upvoteable_type| string    | null: false                       |
+|   created_at  | datetime  | null: false                       |
+|   updated_at  | datetime  | null: false                       |
+
+<ul>
+  <li><code>upvoter_id</code> references the <code>users</code> table</li>
+  <li><code>upvotable_id</code> references the <code>tracks</code> table or the <code>comments</code> table from polymorphic associations</li>
+  <li>index on <code>upvoter_id</code></li>
+  <li>index on <code>[upvoteable_id, upvoter_id], unique: true</code></li>
+</ul>
