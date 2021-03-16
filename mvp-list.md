@@ -36,7 +36,7 @@
       <li>Allows the logged in user to save or cancel the annotation</li>
     </ul>
   </ul>
-<h3>5. Comments(3/25/2021)</h3>
+<h3>5. Comments(3/24/2021)</h3>
   <ul>
     <li>Comments can be submitted by logged in users through a comment form at the bottom of the left side of the page</li>
     <ul>
@@ -46,7 +46,7 @@
     <li>Comments show the name of the user who submitted the comment</li>
     <li>Comments that are submitted show up without refreshing the page</li>
   </ul>
-<h3>6. Upvotes(3/28/2021)</h3>
+<h3>6. Upvotes(3/26/2021)</h3>
   <ul>
     <li>Upvotes can be made by logged in users</li>
     <ul>
