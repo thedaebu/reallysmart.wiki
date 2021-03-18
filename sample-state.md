@@ -38,6 +38,7 @@
             upvote_count: 2,            
             annotator_id: 1,
             track_id: 2,
+            upvotedByCurrentUser: true,
             comments: {
               1: {
                 id: 1,
@@ -46,6 +47,7 @@
                 commenter_id: 2,
                 commentable_id: 1,
                 commentable_type: 'annotation',
+                upvotedByCurrentUser: false,
               },
             },
           },
@@ -58,6 +60,7 @@
             commenter_id: 1,
             commentable_id: 2,
             commentable_type: 'track',
+            upvotedByCurrentUser: true,
           },
       },
     },
@@ -71,6 +74,6 @@
     annotationForm: ["Annotation body cannot be blank"],
     commentForm: {"Comment body cannot be blank"],
   },
-  session: { currentUserId: 16 }
+  session: { currentUserId: 3 }
 }
 </pre>
