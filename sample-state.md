@@ -1,6 +1,16 @@
 <pre>
 {
   entities: {
+     users: {
+      1: {
+        id: 1,
+        username: "thedaebu", 
+      },
+      2: {
+        id: 2,
+        username: "reallysmart", 
+      }, 
+    },
     tracks: {
       1: {
         id: 1,
@@ -21,17 +31,16 @@
                 And she's got us all under her trance...",
         artist: "Niki",
         artwork_url: "www.niki.com/selene.jpg",
+        comments: {
+          1: {
+            id: 1,
+            body: "this is really smart", 
+            commenter_id: 2,
+            commentable_id: 1,
+            commentable_type: 'annotation',
+          },
+        },
       },
-    },
-    users: {
-      1: {
-        id: 1,
-        username: "thedaebu", 
-      },
-      2: {
-        id: 2,
-        username: "reallysmart", 
-      }, 
     },
     annotations: {
       1: {
@@ -39,15 +48,6 @@
         body: "This means that there is something going on with Selene", 
         annotator_id: 1,
         track_id: 2,
-      },
-    },
-    comments: {
-      1: {
-        id: 1,
-        body: "this is really smart", 
-        commenter_id: 2,
-        commentable_id: 1,
-        commentable_type: 'annotation',
       },
     },
   },
