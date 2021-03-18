@@ -3,9 +3,6 @@
   <li><code>/</code></li>
     <ul>
       <li><code>TrackIndex</code></li>
-      <ul>
-        <li><code>TrackIndexItem</code></li>
-      </ul>
     </ul>
 </ul>
 <ul>
@@ -24,10 +21,12 @@
   <li><code>/track/:trackid</code></li>
     <ul>
       <li><code>TrackItem</code></li>
-      <li><code>LyricsItem</code></li>
-      <li><code>CommentIndex</code></li>
       <ul>
-        <li><code>CommentIndexItem</code></li>
+        <li><code>AnnotationItem</code></li>
+          <ul>
+            <li><code>CommentItem</code></li>
+          </ul>
+        <li><code>CommentItem</code></li>
       </ul>
     </ul>
 </ul>
