@@ -78,6 +78,6 @@
 
 <ul>
   <li><code>upvoter_id</code> references the <code>users</code> table</li>
-  <li><code>upvotable_id</code> references the <code>tracks</code> table or the <code>comments</code> table from polymorphic associations</li>
+  <li><code>upvotable_id</code> references the <code>annotations</code> table or the <code>comments</code> table from polymorphic associations</li>
   <li>index on <code>[upvoteable_id, upvoter_id], unique: true</code></li>
 </ul>
