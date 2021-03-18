@@ -31,23 +31,31 @@
                 And she's got us all under her trance...",
         artist: "Niki",
         artwork_url: "www.niki.com/selene.jpg",
-        comments: {
+        annotations: {
           1: {
             id: 1,
-            body: "this is really smart", 
-            commenter_id: 2,
-            commentable_id: 1,
-            commentable_type: 'annotation',
+            body: "This means that there is something going on with Selene", 
+            annotator_id: 1,
+            track_id: 2,
+            comments: {
+              1: {
+                id: 1,
+                body: "this is really smart", 
+                commenter_id: 2,
+                commentable_id: 1,
+                commentable_type: 'annotation',
+              },
+            },
           },
         },
-      },
-    },
-    annotations: {
-      1: {
-        id: 1,
-        body: "This means that there is something going on with Selene", 
-        annotator_id: 1,
-        track_id: 2,
+        comments: {
+          1: {
+            id: 2,
+            body: "I love this song!"
+            commenter_id: 1,
+            commentable_id: 2,
+            commentable_type: 'track',
+          },
       },
     },
   },
