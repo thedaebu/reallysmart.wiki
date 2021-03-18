@@ -35,12 +35,14 @@
           1: {
             id: 1,
             body: "This means that there is something going on with Selene", 
+            upvote_count: 2,            
             annotator_id: 1,
             track_id: 2,
             comments: {
               1: {
                 id: 1,
                 body: "this is really smart", 
+                upvote_count: 0,
                 commenter_id: 2,
                 commentable_id: 1,
                 commentable_type: 'annotation',
@@ -52,6 +54,7 @@
           1: {
             id: 2,
             body: "I love this song!"
+            upvote_count: 1,
             commenter_id: 1,
             commentable_id: 2,
             commentable_type: 'track',
