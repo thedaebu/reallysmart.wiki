@@ -15,7 +15,7 @@
   </ul>
 <h3><code>annotations</code></h3>
   <ul>
-    <li><code>GET /api/annotations/:id</code> - individual annotation show route</li>
+    <li><code>GET /api/annotations</code> - annotation index route</li>
     <li><code>POST /api/annotations</code> - annotation create route</li>
     <li><code>DELETE /api/annotations/:id</code> - individual annotation destroy route</li>
   </ul>
