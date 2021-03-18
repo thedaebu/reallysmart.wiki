@@ -5,8 +5,8 @@
   </ul>
 <h3><code>session</code></h3>
   <ul>
-    <li><code>GET /api/session</code> - log in route</li>
-    <li><code>POST /api/session</code> - log out route</li>
+    <li><code>POST /api/session</code> - log in route</li>
+    <li><code>DELETE /api/session</code> - log out route</li>
   </ul>
 <h3><code>tracks</code></h3>
   <ul>
