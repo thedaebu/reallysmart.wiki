@@ -16,11 +16,11 @@
       <ul>
         <li>(Bonus)Add other information such as producer, album, etc.</li>
       </ul>
-    <li>Contains a bio of the track submitted by a user on the right side of the page</li>
+    <li>Contains the lyrics of the track organized by the sections of the song on the left side of the page</li>
+    <li>(Bonus)Contains a bio of the track submitted by a user on the right side of the page</li>
     <ul>
       <li>(Bonus)Contains various track information</li>
     </ul>
-    <li>Contains the lyrics of the track organized by the sections of the song on the left side of the page</li>
     <li>(Bonus)Allows a logged in user to edit the lyrics or submit a form that takes lyric edits into consideration</li>
   </ul>
 <h3>4. Annotations(3/22/2021)</h3>
