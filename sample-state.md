@@ -38,6 +38,8 @@
             upvote_count: 2,            
             annotator_id: 1,
             track_id: 2,
+            start_index: 5,
+            end_index: 10,
             upvotedByCurrentUser: true,
             comments: {
               1: {
