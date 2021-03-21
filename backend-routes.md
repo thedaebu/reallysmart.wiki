@@ -10,24 +10,23 @@
   </ul>
 <h3><code>tracks</code></h3>
   <ul>
-    <li><code>GET /api/tracks</code> - tracks index route/home page</li>
-    <li><code>GET /api/tracks/:id</code> - individual track show route</li>
+    <li><code>GET /api/tracks</code> - track index route/home page</li>
+    <li><code>GET /api/tracks/:id</code> - track show route</li>
   </ul>
 <h3><code>annotations</code></h3>
   <ul>
-    <li><code>GET /api/annotations</code> - annotation index route</li>
+    <li><code>GET /api/annotations/:id</code> - annotation show route</li>
     <li><code>POST /api/annotations</code> - annotation create route</li>
-    <li><code>DELETE /api/annotations/:id</code> - individual annotation destroy route</li>
   </ul>
 <h3><code>comments</code></h3>
   <ul>
-    <li><code>GET /api/comments</code> - comment index route</li>
+    <li><code>GET /api/comments/:id</code> - comment show route</li>
     <li><code>POST /api/comments</code> - comment create route</li>
-    <li><code>DELETE /api/comments/:id</code> - individual comment destroy route</li>
   </ul>
 <h3><code>upvotes</code></h3>
   <ul>
     <li><code>GET /api/upvotes</code> - upvote index route</li>
+    <li><code>GET /api/upvotes/:id</code> - upvote show route</li>
     <li><code>POST /api/upvotes</code> - upvote create route</li>
     <li><code>DELETE /api/upvotes/:id</code> - individual upvote destroy route</li>
   <ul>
