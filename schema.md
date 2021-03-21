@@ -24,7 +24,7 @@
 |    title    | string    | null: false              |
 |    lyrics   | text      | null: false              |
 |    artist   | string    | null: false              |
-| artwork_url | string    | null: false              |
+| artwork_path| string    | null: false              |
 |  created_at | datetime  | null: false              |
 |  updated_at | datetime  | null: false              |
 
@@ -36,6 +36,8 @@
 |     body     | text      | null: false                       |
 | annotator_id | integer   | null: false, indexed, foreign key |
 |   track_id   | integer   | null: false, indexed, foreign key |
+|  start_index | integer   | null: false                       |
+|  end_index   | integer   | null: false                       |
 |  created_at  | datetime  | null: false                       |
 |  updated_at  | datetime  | null: false                       |
 
