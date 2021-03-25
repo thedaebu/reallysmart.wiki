@@ -21,7 +21,7 @@
     </ul>
 </ul>
 <ul>
-  <li><code>/track/:trackid</code></li>
+  <li><code>/tracks/:trackid</code></li>
     <ul>
       <li><code>TrackShow</code></li>
       <ul>
