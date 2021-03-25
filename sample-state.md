@@ -15,20 +15,20 @@
       1: {
         id: 1,
         title: "El Chapo",
-        lyrics: "Skrillex           
-                 Bangladesh
-                 I am the God (God, God, God)
-                 (God, God, God, God)...",
+        body: "Skrillex           
+              Bangladesh
+              I am the God (God, God, God)
+              (God, God, God, God)...",
         artist: "The Game",
         artwork_url: "www.thegame.com/elchapo.jpg",
       },
       2: {    
         id: 2,
         title: "Selene",
-        lyrics: "She's taken over
-                She's making me want your body closer
-                Having a little trouble staying sober
-                And she's got us all under her trance...",
+        body: "She's taken over
+              She's making me want your body closer
+              Having a little trouble staying sober
+              And she's got us all under her trance...",
         artist: "Niki",
         artwork_url: "www.niki.com/selene.jpg",
         annotations: {
@@ -48,7 +48,7 @@
                 upvote_count: 0,
                 commenter_id: 2,
                 commentable_id: 1,
-                commentable_type: 'annotation',
+                commentable_type: 'Annotation',
                 upvotedByCurrentUser: false,
               },
             },
@@ -61,14 +61,13 @@
             upvote_count: 1,
             commenter_id: 1,
             commentable_id: 2,
-            commentable_type: 'track',
+            commentable_type: 'Track',
             upvotedByCurrentUser: true,
           },
       },
     },
   },
   ui: {
-    loading: true/false,
     modal: true/false
   },
   errors: {
