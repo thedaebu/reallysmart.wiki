@@ -28,7 +28,7 @@
     <li>Annotations that have already been made for song lyrics are recognized with a different text background color</li>
     <ul>
       <li>Clicking on lyric text that already has an annotation will remove the track bio and reveal the annotation on the right side of the page</li>
-      <li>(Bonus)The annotation shows the user who submitted the annotation</li>
+      <li>The annotation shows the user who submitted the annotation</li>
     </ul>
     <li>Clicking and dragging the mouse over an amount of lyric text will reveal the annotation form for the selected lyrics text on the right side of the page</li>
     <ul>
@@ -38,7 +38,7 @@
   </ul>
 <h3>5. Comments(3/24/2021)</h3>
   <ul>
-    <li>Comments can be submitted by logged in users through a comment form at the bottom of the left side of the page</li>
+    <li>Comments can be submitted by logged in users through a comment form</li>
     <ul>
       <li>Comments can be made of the track at the bottom of the left side of the page</li>
       <li>Comments can be made of the annotation at the bottom of the right side of the page</li>
