@@ -25,7 +25,6 @@
   </ul>
 <h3><code>upvotes</code></h3>
   <ul>
-    <li><code>GET /api/upvotes</code> - upvote index route</li>
     <li><code>GET /api/upvotes/:id</code> - upvote show route</li>
     <li><code>POST /api/upvotes</code> - upvote create route</li>
     <li><code>DELETE /api/upvotes/:id</code> - individual upvote destroy route</li>
