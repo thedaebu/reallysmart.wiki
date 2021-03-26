@@ -4,77 +4,75 @@
      users: {
       1: {
         id: 1,
-        username: "thedaebu", 
+        username: "reallysmart", 
       },
       2: {
         id: 2,
-        username: "reallysmart", 
+        username: "notsosmart", 
       }, 
     },
     tracks: {
       1: {
         id: 1,
-        title: "El Chapo",
-        body: "Skrillex           
-              Bangladesh
-              I am the God (God, God, God)
-              (God, God, God, God)...",
-        artist: "The Game",
-        artwork_url: "www.thegame.com/elchapo.jpg",
+        title: "Blue",
+        body: "[Chorus: Gaeko & Crush]
+              하늘은 blue (oh yeah yeah)..."
+        artist: "Dynamic Duo",
+        artwork_url: "www.dynamicduo.com/blue.jpg",
+        annotation_ids: [],
+        comment_ids: []
       },
       2: {    
         id: 2,
         title: "Selene",
         body: "She's taken over
-              She's making me want your body closer
-              Having a little trouble staying sober
-              And she's got us all under her trance...",
+              She's making me want your body closer...",
         artist: "Niki",
         artwork_url: "www.niki.com/selene.jpg",
-        annotations: {
-          1: {
-            id: 1,
-            body: "This means that there is something going on with Selene", 
-            upvote_count: 2,            
-            annotator_id: 1,
-            track_id: 2,
-            start_index: 5,
-            end_index: 10,
-            upvotedByCurrentUser: true,
-            comments: {
-              1: {
-                id: 1,
-                body: "this is really smart", 
-                upvote_count: 0,
-                commenter_id: 2,
-                commentable_id: 1,
-                commentable_type: 'Annotation',
-                upvotedByCurrentUser: false,
-              },
-            },
-          },
-        },
-        comments: {
-          1: {
-            id: 2,
-            body: "I love this song!"
-            upvote_count: 1,
-            commenter_id: 1,
-            commentable_id: 2,
-            commentable_type: 'Track',
-            upvotedByCurrentUser: true,
-          },
+        annotation_ids: [1],
+        comment_ids: [1]
+      },
+    },
+    annotations: {
+      1: {
+        id: 1,
+        body: "This means that there is something going on with Selene",            
+        annotator_id: 1,
+        annotator: "reallysmart"
+        track_id: 2,
+        start_index: 5,
+        end_index: 10,
+        comment_ids: [1],
+        upvote_count: 2, 
+        upvotedByCurrentUser: true,
+    },
+    comments: {
+      1: {
+        id: 1,
+        body: "this is really smart", 
+        upvote_count: 0,
+        commenter_id: 1,
+        commenter: "thedaebu"
+        commentable_id: 1,
+        upvotedByCurrentUser: false,
+      },
+      2: {
+        id: 2,
+        body: "I love this song!"
+        upvote_count: 1,
+        commenter_id: 1,
+        commenter: "reallysmart"
+        commentable_id: 2,
+        upvotedByCurrentUser: true,
       },
     },
   },
-  ui: {
-    modal: true/false
-  },
+  modal: true/false
   errors: {
-    login: ["Incorrect username/password combination"],
-    annotationForm: ["Annotation body cannot be blank"],
-    commentForm: {"Comment body cannot be blank"],
+    sessionErrors: ["Incorrect username/password combination"],
+    annotationErrors: ["Annotation body cannot be blank"],
+    commentErrors: {"Comment body cannot be blank"],
   },
-  session: { currentUserId: 3 }
+  session: { id: 3 }
 }
 </pre>
