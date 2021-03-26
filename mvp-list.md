@@ -35,6 +35,7 @@
       <li>The annotation form will have a text area for the explanation of the lyric text</li>
       <li>Allows the logged in user to save or cancel the annotation</li>
     </ul>
+    <li>Annotations that are submitted show up on the text without refreshing the page</li>
   </ul>
 <h3>5. Comments(3/25/2021)</h3>
   <ul>
